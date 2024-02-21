@@ -1,2 +1,1 @@
-Welcome to the OdinRunes wiki!
-This will be updated regularly to showcase the use cases of OdinRunes.  
+Welcome to the OdinRunes wiki, your gif guide to the latest features and applications. Discover how to engage in interactive conversations with crawled content using GPT, and optimize your study practices with GPT OCR for more effective learning. Plus, explore the enhanced capabilities with support for Ollama integration. Stay tuned for regular updates on additional functionalities, making OdinRunes your essential tool for various tasks.
