@@ -16,4 +16,12 @@ Welcome to the OdinRunes wiki, your gif guide to the latest features and applica
 
 ## How to set your preferred editor for different chats?
 ![How to set your preferred editor?](https://github.com/leonid20000/OdinRunes/assets/26918192/908a5e1e-3a25-4f2f-ba87-18a0cd3c50d3)
+
+## How to query your CCTV cameras using GPT?
+![How to query your CCTV cameras using GPT](https://github.com/user-attachments/assets/1890f3cd-2574-40f4-a4b7-d85dd9ee430a)
+
+## How to draw stuff for your GPT?
+![How to draw stuff for your GPT](https://github.com/user-attachments/assets/97712522-e0d0-4e71-9686-282100d4d112)
+
+
  
